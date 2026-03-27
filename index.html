@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bonface Mutuku Kioko — Embedded Linux & IoT Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Bonface<span> Kioko</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div style="position:relative;z-index:1;">
+<div class="hero">
+  <div class="hero-content">
+    <div class="hero-tag">Available for remote &amp; on-site roles — Kenya + Worldwide</div>
+    <h1>Bonface<br><span class="accent">Mutuku</span> Kioko</h1>
+    <p class="hero-subtitle">Embedded Linux &amp; IoT Systems Engineer</p>
+    <p class="hero-desc">
+      I build connected hardware systems that work in the real world — not just in the lab.
+      5+ years taking IoT products from bare PCB prototype to 24/7 production deployment
+      across food &amp; beverage retail and industrial automation.
+    </p>
+    <div class="hero-pills">
+      <span class="pill green">Python</span>
+      <span class="pill green">Embedded Linux</span>
+      <span class="pill green">Raspberry Pi</span>
+      <span class="pill blue">I2C · SPI · CAN · UART</span>
+      <span class="pill blue">Custom PCB</span>
+      <span class="pill blue">GitHub CI/CD</span>
+      <span class="pill">IoT</span>
+      <span class="pill">Robotics</span>
+      <span class="pill">Prototype-to-Production</span>
+      <span class="pill green">Remote Worldwide &amp; On-site Kenya</span>
+    </div>
+    <div class="hero-ctas">
+      <a href="#projects" class="btn-primary">View Projects →</a>
+      <a href="#contact" class="btn-secondary">Get in Touch</a>
+      <a href="https://www.linkedin.com/in/bonface-kioko-6121951a3" target="_blank" class="btn-secondary">LinkedIn</a>
+    </div>
+  </div>
+
+  <svg class="hero-visual" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+    <rect x="120" y="120" width="160" height="160" rx="8" fill="none" stroke="#1D9E75" stroke-width="2"/>
+    <rect x="136" y="136" width="128" height="128" rx="4" fill="none" stroke="#1D9E75" stroke-width="1"/>
+    <text x="200" y="196" font-family="JetBrains Mono" font-size="12" fill="#1D9E75" text-anchor="middle">RPi CM4</text>
+    <text x="200" y="212" font-family="JetBrains Mono" font-size="9" fill="#378ADD" text-anchor="middle">Embedded Linux</text>
+    <line x1="120" y1="152" x2="60" y2="152" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="60" y1="152" x2="60" y2="100" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="120" y1="168" x2="40" y2="168" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="120" y1="184" x2="60" y2="184" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="120" y1="200" x2="40" y2="200" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="120" y1="216" x2="60" y2="216" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="120" y1="232" x2="40" y2="232" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="120" y1="248" x2="60" y2="248" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="280" y1="152" x2="340" y2="152" stroke="#378ADD" stroke-width="2"/>
+    <line x1="340" y1="152" x2="340" y2="100" stroke="#378ADD" stroke-width="2"/>
+    <line x1="280" y1="168" x2="360" y2="168" stroke="#378ADD" stroke-width="2"/>
+    <line x1="280" y1="184" x2="340" y2="184" stroke="#378ADD" stroke-width="2"/>
+    <line x1="280" y1="200" x2="360" y2="200" stroke="#378ADD" stroke-width="2"/>
+    <line x1="280" y1="216" x2="340" y2="216" stroke="#378ADD" stroke-width="2"/>
+    <line x1="280" y1="232" x2="360" y2="232" stroke="#378ADD" stroke-width="2"/>
+    <line x1="280" y1="248" x2="340" y2="248" stroke="#378ADD" stroke-width="2"/>
+    <line x1="152" y1="120" x2="152" y2="60" stroke="#EF9F27" stroke-width="2"/>
+    <line x1="168" y1="120" x2="168" y2="40" stroke="#EF9F27" stroke-width="2"/>
+    <line x1="184" y1="120" x2="184" y2="60" stroke="#EF9F27" stroke-width="2"/>
+    <line x1="200" y1="120" x2="200" y2="40" stroke="#EF9F27" stroke-width="2"/>
+    <line x1="216" y1="120" x2="216" y2="60" stroke="#EF9F27" stroke-width="2"/>
+    <line x1="232" y1="120" x2="232" y2="40" stroke="#EF9F27" stroke-width="2"/>
+    <line x1="248" y1="120" x2="248" y2="60" stroke="#EF9F27" stroke-width="2"/>
+    <line x1="152" y1="280" x2="152" y2="340" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="168" y1="280" x2="168" y2="360" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="184" y1="280" x2="184" y2="340" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="200" y1="280" x2="200" y2="360" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="216" y1="280" x2="216" y2="340" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="232" y1="280" x2="232" y2="360" stroke="#1D9E75" stroke-width="2"/>
+    <line x1="248" y1="280" x2="248" y2="340" stroke="#1D9E75" stroke-width="2"/>
+    <circle cx="60" cy="100" r="5" fill="#1D9E75"/>
+    <circle cx="40" cy="168" r="3" fill="#1D9E75"/>
+    <circle cx="340" cy="100" r="5" fill="#378ADD"/>
+    <circle cx="360" cy="200" r="3" fill="#378ADD"/>
+  </svg>
+</div>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat"><div class="stat-n">5+</div><div class="stat-l">Years experience</div></div>
+    <div class="stat"><div class="stat-n">100+</div><div class="stat-l">IoT units deployed</div></div>
+    <div class="stat"><div class="stat-n">3</div><div class="stat-l">Industries served</div></div>
+    <div class="stat"><div class="stat-n">24/7</div><div class="stat-l">Production uptime</div></div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-label">About me</div>
+  <div class="section-title">Hardware intuition.<br>Software precision.</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;">
+    <div>
+      <p style="font-size:13px;color:var(--text2);line-height:1.9;margin-bottom:18px;">
+        I am an Embedded Linux &amp; IoT Systems Integration Engineer based in Nairobi, Kenya.
+        My strength is the hardware-software bridge — I understand the hardware deeply enough
+        to write firmware that doesn't fight it, and I understand the software well enough
+        to design hardware that doesn't limit it.
+      </p>
+      <p style="font-size:13px;color:var(--text2);line-height:1.9;margin-bottom:18px;">
+        Most recently I led the development of a 100+ unit smart dispenser fleet and integrated
+        a 3-axis robotic dispensing arm into live consumer environments — both built on
+        Embedded Linux, Python firmware, and custom PCB hardware at Fresh Networks, Nairobi.
+      </p>
+      <p style="font-size:13px;color:var(--text2);line-height:1.9;">
+        I am currently building Bicifu Technologies — an AI-powered agricultural platform
+        covering crop detection through to input purchasing and product sales.
+        Available immediately for remote roles globally and on-site roles in Kenya.
+      </p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px;">
+      <div style="background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:16px 20px;">
+        <div style="font-size:10px;color:var(--text3);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px;">Location</div>
+        <div style="font-size:13px;color:var(--text);">Nairobi, Kenya — Remote worldwide</div>
+      </div>
+      <div style="background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:16px 20px;">
+        <div style="font-size:10px;color:var(--text3);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px;">Education</div>
+        <div style="font-size:13px;color:var(--text);">BEng Electrical &amp; Electronics Engineering</div>
+        <div style="font-size:11px;color:var(--text2);">Technical University of Kenya · 2nd Class Upper</div>
+      </div>
+      <div style="background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:16px 20px;">
+        <div style="font-size:10px;color:var(--text3);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px;">Certification</div>
+        <div style="font-size:13px;color:var(--text);">Generative AI Development — OUK · 2025</div>
+        <div style="font-size:11px;color:var(--green2);">Top 10 project across entire cohort</div>
+      </div>
+      <div style="background:var(--bg2);border:1px solid var(--border2);border-radius:10px;padding:16px 20px;">
+        <div style="font-size:10px;color:var(--green);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px;">Availability</div>
+        <div style="font-size:13px;color:var(--green2);">Open to remote &amp; on-site — available immediately</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="background:var(--bg2);max-width:100%;padding:100px 0;">
+  <div style="max-width:1200px;margin:0 auto;padding:0 48px;">
+    <div class="section-label">Technical skills</div>
+    <div class="section-title">Full-stack hardware<br>&amp; firmware expertise</div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-card-icon">⚡</div>
+        <h3>Embedded Linux &amp; Firmware</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Python</span><span class="skill-tag">Embedded Linux</span>
+          <span class="skill-tag">Raspberry Pi</span><span class="skill-tag">RPi Compute Module</span>
+          <span class="skill-tag">Arduino</span><span class="skill-tag">Bash Scripting</span>
+          <span class="skill-tag">SSH</span><span class="skill-tag">GitHub Actions CI/CD</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon">🔌</div>
+        <h3>IoT &amp; Communication Protocols</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">I2C</span><span class="skill-tag">SPI</span>
+          <span class="skill-tag">CAN Bus</span><span class="skill-tag">UART</span>
+          <span class="skill-tag">HTTP/REST APIs</span><span class="skill-tag">TCP/IP</span>
+          <span class="skill-tag">GSM/4G</span><span class="skill-tag">PWM</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon">🔧</div>
+        <h3>Hardware &amp; Systems Design</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">Custom PCB Design</span><span class="skill-tag">Power Electronics</span>
+          <span class="skill-tag">Sensor Integration</span><span class="skill-tag">Schematic Reading</span>
+          <span class="skill-tag">HIL Testing</span><span class="skill-tag">Prototype-to-Production</span>
+        </div>
+      </div>
+      <div class="skill-card">
+        <div class="skill-card-icon">🤖</div>
+        <h3>Robotics &amp; Control Systems</h3>
+        <div class="skill-tags">
+          <span class="skill-tag">3-Axis Robotic Arm</span><span class="skill-tag">PID Control</span>
+          <span class="skill-tag">Motion Planning</span><span class="skill-tag">Robotic Kinematics</span>
+          <span class="skill-tag">Real-Time Sensor Feedback</span><span class="skill-tag">Industrial Automation</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-label">Featured projects</div>
+  <div class="section-title">Production systems.<br>Real-world impact.</div>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-header">
+        <div class="project-icon">🥛</div>
+        <span class="project-status status-live">Production · 2023–2026</span>
+      </div>
+      <h3>Smart Dispenser Fleet — IoT System</h3>
+      <p>Designed and deployed a production fleet of 100+ internet-connected smart dispensers
+        from bare PCB prototype to 24/7 retail deployment across Nairobi.</p>
+      <ul class="project-highlights">
+        <li>Python firmware on Raspberry Pi with real-time sensor feedback</li>
+        <li>GSM/4G cellular connectivity and cloud backend integration</li>
+        <li>Live telemetry monitoring across all deployed units</li>
+        <li>Custom PCB suite — power, flow control, cellular connectivity</li>
+        <li>GitHub CI/CD pipeline for reliable fleet-wide firmware updates</li>
+      </ul>
+      <div class="project-stack">
+        <span class="stack-tag">Python</span><span class="stack-tag">Raspberry Pi</span>
+        <span class="stack-tag">Embedded Linux</span><span class="stack-tag">Custom PCB</span>
+        <span class="stack-tag">I2C/SPI/UART</span><span class="stack-tag">GSM/4G</span>
+        <span class="stack-tag">GitHub Actions</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <div class="project-icon">🦾</div>
+        <span class="project-status status-live">Production · 2023–2024</span>
+      </div>
+      <h3>Robotic Milk Dispensing System</h3>
+      <p>Engineered a 3-axis robotic arm system for automated hygienic milk dispensing —
+        designed, tested, and deployed into live consumer environments.</p>
+      <ul class="project-highlights">
+        <li>Python-based motion control logic with PID control</li>
+        <li>Kinematic calculations for precise 3-axis positioning</li>
+        <li>Hardware-in-the-Loop testing before consumer deployment</li>
+        <li>Measurably reduced human-contact contamination in production</li>
+      </ul>
+      <div class="project-stack">
+        <span class="stack-tag">Python</span><span class="stack-tag">PID Control</span>
+        <span class="stack-tag">Kinematics</span><span class="stack-tag">HIL Testing</span>
+        <span class="stack-tag">Raspberry Pi</span><span class="stack-tag">Actuator Control</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <div class="project-icon">🌱</div>
+        <span class="project-status status-progress">In Progress · 2025–present</span>
+      </div>
+      <h3>Bicifu Technologies — AgriTech AI Platform</h3>
+      <p>Co-founding and building an AI-powered agricultural platform covering crop detection,
+        input purchasing, and product sales on a single integrated system.</p>
+      <ul class="project-highlights">
+        <li>AI-powered crop detection and health monitoring</li>
+        <li>End-to-end platform from field data to marketplace</li>
+        <li>Applying GenAI development skills from OUK certification</li>
+        <li>IoT sensor integration for real-time farm data collection</li>
+      </ul>
+      <div class="project-stack">
+        <span class="stack-tag">GenAI</span><span class="stack-tag">Python</span>
+        <span class="stack-tag">IoT</span><span class="stack-tag">Computer Vision</span>
+        <span class="stack-tag">REST APIs</span>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-header">
+        <div class="project-icon">💻</div>
+        <span class="project-status status-live">Active · 2025–present</span>
+      </div>
+      <h3>BK Tech Hub</h3>
+      <p>Technical services company providing embedded systems consulting, web development,
+        and IoT prototyping services to clients across East Africa and globally.</p>
+      <ul class="project-highlights">
+        <li>Embedded systems and IoT consulting</li>
+        <li>Web development and digital solutions</li>
+        <li>Hardware prototyping and PCB design services</li>
+      </ul>
+      <div class="project-stack">
+        <span class="stack-tag">Embedded Systems</span><span class="stack-tag">IoT</span>
+        <span class="stack-tag">Web Dev</span><span class="stack-tag">PCB Design</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="background:var(--bg2);max-width:100%;padding:100px 0;">
+  <div style="max-width:1200px;margin:0 auto;padding:0 48px;">
+    <div class="section-label">Work experience</div>
+    <div class="section-title">5+ years building<br>production systems.</div>
+    <div class="exp-list">
+
+      <div class="exp-item">
+        <div>
+          <div class="exp-date">Nov 2023 — Jan 2026</div>
+          <div style="margin-top:8px;font-size:10px;color:var(--text3);">Nairobi, Kenya</div>
+        </div>
+        <div>
+          <div class="exp-company">Fresh Networks</div>
+          <div class="exp-role">Technical Lead &amp; Head of Systems</div>
+          <ul class="exp-bullets">
+            <li>Led end-to-end development of 100+ Python-driven smart dispensers on Raspberry Pi — firmware, PCB design, and 24/7 retail deployment</li>
+            <li>Integrated a 3-axis robotic arm system — Python motion control, stress testing, live consumer deployment</li>
+            <li>Designed custom PCB suite incorporating power management, protection circuits, and multi-sensor interfacing</li>
+            <li>Coordinated and led cross-functional team of 3–5 engineers across firmware, hardware, and backend</li>
+            <li>Established GitHub CI/CD pipelines via GitHub Actions for reliable fleet-wide firmware deployments</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div>
+          <div class="exp-date">Jan 2023 — Nov 2023</div>
+          <div style="margin-top:8px;font-size:10px;color:var(--text3);">Nairobi, Kenya</div>
+        </div>
+        <div>
+          <div class="exp-company">Fresh Networks</div>
+          <div class="exp-role">Embedded &amp; Electronics Engineer</div>
+          <ul class="exp-bullets">
+            <li>Developed and optimized Python firmware on Raspberry Pi for real-time sensor feedback — I2C, SPI, CAN bus, UART</li>
+            <li>Designed and prototyped custom PCB architectures from schematic through to physical board bring-up</li>
+            <li>Implemented Hardware-in-the-Loop testing frameworks for robotic motion validation</li>
+            <li>Maintained SSH-based remote access and Linux shell workflows for distributed device management</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="exp-item">
+        <div>
+          <div class="exp-date">Oct 2021 — Jan 2023</div>
+          <div style="margin-top:8px;font-size:10px;color:var(--text3);">Nairobi, Kenya</div>
+        </div>
+        <div>
+          <div class="exp-company">KOKO Networks</div>
+          <div class="exp-role">Engineering Technician</div>
+          <ul class="exp-bullets">
+            <li>Deployed and maintained distributed fleet of IoT-enabled smart tankers and dispensers</li>
+            <li>Identified moisture ingress issue in main control board — directly triggered critical hardware redesign</li>
+            <li>Served as technical bridge between field realities and R&amp;D engineering team</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-label">Get in touch</div>
+  <div class="section-title">Let's build something<br>real together.</div>
+  <div class="contact-grid">
+    <div class="contact-text">
+      <p>I am actively seeking embedded Linux and IoT systems roles — remote globally
+        or on-site in Kenya. If you are building real hardware products and need an
+        engineer who can own the full hardware-software integration cycle — let's talk.</p>
+      <p>Based in Nairobi, Kenya. Available immediately.
+        Open to full-time remote roles, on-site roles in Kenya, and freelance contracts.</p>
+      <div class="contact-links">
+        <a href="mailto:bonsteeve@gmail.com" class="contact-link">
+          <div class="contact-link-icon">✉</div>
+          <div>
+            <div style="font-weight:500;color:var(--text);margin-bottom:2px;">Email</div>
+            <div style="font-size:11px;">bonsteeve@gmail.com</div>
+          </div>
+        </a>
+        <a href="tel:+254729295315" class="contact-link">
+          <div class="contact-link-icon">📞</div>
+          <div>
+            <div style="font-weight:500;color:var(--text);margin-bottom:2px;">Phone / WhatsApp</div>
+            <div style="font-size:11px;">+254 729 295 315</div>
+          </div>
+        </a>
+        <a href="https://www.linkedin.com/in/bonface-kioko-6121951a3" target="_blank" class="contact-link">
+          <div class="contact-link-icon">in</div>
+          <div>
+            <div style="font-weight:500;color:var(--text);margin-bottom:2px;">LinkedIn</div>
+            <div style="font-size:11px;">linkedin.com/in/bonface-kioko-6121951a3</div>
+          </div>
+        </a>
+        <a href="https://github.com/bonsteeve" target="_blank" class="contact-link">
+          <div class="contact-link-icon">gh</div>
+          <div>
+            <div style="font-weight:500;color:var(--text);margin-bottom:2px;">GitHub</div>
+            <div style="font-size:11px;">github.com/bonsteeve</div>
+          </div>
+        </a>
+        <a href="https://www.bktechhub.com" target="_blank" class="contact-link">
+          <div class="contact-link-icon">🌐</div>
+          <div>
+            <div style="font-weight:500;color:var(--text);margin-bottom:2px;">BK Tech Hub</div>
+            <div style="font-size:11px;">bktechhub.com</div>
+          </div>
+        </a>
+      </div>
+    </div>
+    <div class="availability-card">
+      <div class="avail-header">
+        <div class="avail-dot"></div>
+        <span>Currently available</span>
+      </div>
+      <div class="avail-items">
+        <div class="avail-item"><span class="key">Role type</span><span class="val">Full-time or Contract</span></div>
+        <div class="avail-item"><span class="key">Work style</span><span class="val">Remote worldwide or On-site Kenya</span></div>
+        <div class="avail-item"><span class="key">Timezone</span><span class="val">EAT (UTC+3)</span></div>
+        <div class="avail-item"><span class="key">Notice period</span><span class="val">Immediately</span></div>
+        <div class="avail-item"><span class="key">Languages</span><span class="val">English (fluent)</span></div>
+        <div class="avail-item"><span class="key">Preferred stack</span><span class="val">Python · Embedded Linux · IoT</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Bonface Mutuku Kioko — Nairobi, Kenya</p>
+  <p style="color:var(--text3);">Embedded Linux &amp; IoT Engineer · Remote Worldwide &amp; On-site Kenya</p>
+</footer>
+
+</body>
+</html>
