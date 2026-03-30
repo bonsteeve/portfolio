@@ -24,9 +24,29 @@
 
 <!-- HERO -->
 <div style="position:relative;z-index:1;">
-<div class="hero">
+<div class="hero" style="display:grid;grid-template-columns:340px 1fr;gap:60px;align-items:center;max-width:1200px;margin:0 auto;padding:120px 48px 80px;">
+
+  <!-- PROFILE PHOTO -->
+  <div style="display:flex;flex-direction:column;align-items:center;animation:fadeUp 0.6s ease both;">
+    <div style="width:100%;max-width:320px;border-radius:24px;overflow:hidden;border:1px solid var(--border2);box-shadow:0 0 0 4px rgba(29,158,117,0.08);aspect-ratio:3/4;">
+      <img
+        src="assets/profile.png"
+        alt="Bonface Mutuku Kioko"
+        style="width:100%;height:100%;object-fit:cover;object-position:top;display:block;"
+        onerror="this.style.display='none';this.parentElement.style.background='var(--bg3)';this.parentElement.style.minHeight='380px';"
+      />
+    </div>
+    <div style="margin-top:14px;text-align:center;">
+      <div style="display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--green2);background:rgba(29,158,117,0.08);border:1px solid var(--border2);border-radius:99px;padding:4px 12px;">
+        <span style="width:6px;height:6px;border-radius:50%;background:var(--green);display:inline-block;animation:pulse 2s ease infinite;"></span>
+        Available immediately
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO CONTENT -->
   <div class="hero-content">
-    <div class="hero-tag">Available for remote &amp; on-site roles — Kenya + Worldwide</div>
+    <div class="hero-tag">Remote &amp; On-site — Kenya + Worldwide</div>
     <h1>Bonface<br><span class="accent">Mutuku</span> Kioko</h1>
     <p class="hero-subtitle">Embedded Linux &amp; IoT Systems Engineer</p>
     <p class="hero-desc">
@@ -53,46 +73,6 @@
     </div>
   </div>
 
-  <svg class="hero-visual" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-    <rect x="120" y="120" width="160" height="160" rx="8" fill="none" stroke="#1D9E75" stroke-width="2"/>
-    <rect x="136" y="136" width="128" height="128" rx="4" fill="none" stroke="#1D9E75" stroke-width="1"/>
-    <text x="200" y="196" font-family="JetBrains Mono" font-size="12" fill="#1D9E75" text-anchor="middle">RPi CM4</text>
-    <text x="200" y="212" font-family="JetBrains Mono" font-size="9" fill="#378ADD" text-anchor="middle">Embedded Linux</text>
-    <line x1="120" y1="152" x2="60" y2="152" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="60" y1="152" x2="60" y2="100" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="120" y1="168" x2="40" y2="168" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="120" y1="184" x2="60" y2="184" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="120" y1="200" x2="40" y2="200" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="120" y1="216" x2="60" y2="216" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="120" y1="232" x2="40" y2="232" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="120" y1="248" x2="60" y2="248" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="280" y1="152" x2="340" y2="152" stroke="#378ADD" stroke-width="2"/>
-    <line x1="340" y1="152" x2="340" y2="100" stroke="#378ADD" stroke-width="2"/>
-    <line x1="280" y1="168" x2="360" y2="168" stroke="#378ADD" stroke-width="2"/>
-    <line x1="280" y1="184" x2="340" y2="184" stroke="#378ADD" stroke-width="2"/>
-    <line x1="280" y1="200" x2="360" y2="200" stroke="#378ADD" stroke-width="2"/>
-    <line x1="280" y1="216" x2="340" y2="216" stroke="#378ADD" stroke-width="2"/>
-    <line x1="280" y1="232" x2="360" y2="232" stroke="#378ADD" stroke-width="2"/>
-    <line x1="280" y1="248" x2="340" y2="248" stroke="#378ADD" stroke-width="2"/>
-    <line x1="152" y1="120" x2="152" y2="60" stroke="#EF9F27" stroke-width="2"/>
-    <line x1="168" y1="120" x2="168" y2="40" stroke="#EF9F27" stroke-width="2"/>
-    <line x1="184" y1="120" x2="184" y2="60" stroke="#EF9F27" stroke-width="2"/>
-    <line x1="200" y1="120" x2="200" y2="40" stroke="#EF9F27" stroke-width="2"/>
-    <line x1="216" y1="120" x2="216" y2="60" stroke="#EF9F27" stroke-width="2"/>
-    <line x1="232" y1="120" x2="232" y2="40" stroke="#EF9F27" stroke-width="2"/>
-    <line x1="248" y1="120" x2="248" y2="60" stroke="#EF9F27" stroke-width="2"/>
-    <line x1="152" y1="280" x2="152" y2="340" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="168" y1="280" x2="168" y2="360" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="184" y1="280" x2="184" y2="340" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="200" y1="280" x2="200" y2="360" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="216" y1="280" x2="216" y2="340" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="232" y1="280" x2="232" y2="360" stroke="#1D9E75" stroke-width="2"/>
-    <line x1="248" y1="280" x2="248" y2="340" stroke="#1D9E75" stroke-width="2"/>
-    <circle cx="60" cy="100" r="5" fill="#1D9E75"/>
-    <circle cx="40" cy="168" r="3" fill="#1D9E75"/>
-    <circle cx="340" cy="100" r="5" fill="#378ADD"/>
-    <circle cx="360" cy="200" r="3" fill="#378ADD"/>
-  </svg>
 </div>
 </div>
 
@@ -110,7 +90,26 @@
 <section id="about">
   <div class="section-label">About me</div>
   <div class="section-title">Hardware intuition.<br>Software precision.</div>
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;">
+  <div style="display:grid;grid-template-columns:220px 1fr 1fr;gap:40px;align-items:start;">
+
+    <!-- PHOTO -->
+    <div style="position:sticky;top:88px;">
+      <div style="position:relative;border-radius:16px;overflow:hidden;border:1px solid var(--border2);aspect-ratio:3/4;">
+        <img
+          src="assets/profile.png"
+          alt="Bonface Mutuku Kioko"
+          style="width:100%;height:100%;object-fit:cover;display:block;"
+          onerror="this.style.display='none';this.parentElement.innerHTML+='<div style=&quot;display:flex;align-items:center;justify-content:center;height:260px;font-size:11px;color:var(--text3);text-align:center;padding:20px;&quot;>Upload assets/profile.png to display photo</div>'"
+        />
+      </div>
+      <div style="margin-top:12px;text-align:center;">
+        <div style="font-size:13px;font-weight:500;color:var(--text);">Bonface Mutuku Kioko</div>
+        <div style="font-size:11px;color:var(--green2);margin-top:3px;">Embedded Linux &amp; IoT Engineer</div>
+        <div style="font-size:10px;color:var(--text3);margin-top:2px;">Nairobi, Kenya</div>
+      </div>
+    </div>
+
+    <!-- BIO -->
     <div>
       <p style="font-size:13px;color:var(--text2);line-height:1.9;margin-bottom:18px;">
         I am an Embedded Linux &amp; IoT Systems Integration Engineer based in Nairobi, Kenya.
@@ -129,6 +128,8 @@
         Available immediately for remote roles globally and on-site roles in Kenya.
       </p>
     </div>
+
+    <!-- INFO CARDS -->
     <div style="display:flex;flex-direction:column;gap:10px;">
       <div style="background:var(--bg2);border:1px solid var(--border);border-radius:10px;padding:16px 20px;">
         <div style="font-size:10px;color:var(--text3);letter-spacing:.1em;text-transform:uppercase;margin-bottom:6px;">Location</div>
@@ -367,11 +368,11 @@
       <p>Based in Nairobi, Kenya. Available immediately.
         Open to full-time remote roles, on-site roles in Kenya, and freelance contracts.</p>
       <div class="contact-links">
-        <a href="mailto:bonsteeve@gmail.com" class="contact-link">
+        <a href="/cdn-cgi/l/email-protection#7a181514090e1f1f0c1f3a1d171b131654191517" class="contact-link">
           <div class="contact-link-icon">✉</div>
           <div>
             <div style="font-weight:500;color:var(--text);margin-bottom:2px;">Email</div>
-            <div style="font-size:11px;">bonsteeve@gmail.com</div>
+            <div style="font-size:11px;"><span class="__cf_email__" data-cfemail="a8cac7c6dbdccdcddecde8cfc5c9c1c486cbc7c5">[email&#160;protected]</span></div>
           </div>
         </a>
         <a href="tel:+254729295315" class="contact-link">
@@ -424,8 +425,4 @@
 <!-- FOOTER -->
 <footer>
   <p>© 2026 Bonface Mutuku Kioko — Nairobi, Kenya</p>
-  <p style="color:var(--text3);">Embedded Linux &amp; IoT Engineer · Remote Worldwide &amp; On-site Kenya</p>
-</footer>
-
-</body>
-</html>
+  <
